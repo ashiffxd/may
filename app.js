@@ -296,7 +296,7 @@ const App = () => {
                 <span className="score-value">{Math.max(0, target - runs)}</span>
               </div>
               <div className="score-box">
-                <span className="score-label">Target</span>
+                <span className="score-label">Target Runs</span>
                 <span className="score-value">{target}</span>
               </div>
               <div className="score-box">
